@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../KFCMongolia/KFCMongolia.csproj" />
+  <Project Path="PizzaHut.csproj" />
+</Solution>

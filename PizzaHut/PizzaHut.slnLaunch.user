@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "PizzaHut.csproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "..\\KFCMongolia\\KFCMongolia.csproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]
